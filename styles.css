@@ -1,0 +1,11 @@
+:root {
+    --fons-crema: #f5eed8;
+    --fons-targeta: #c9c2ad;
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
