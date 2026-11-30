@@ -1,83 +1,135 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <script src="main.js"></script>
-    <title>Suma2</title>
+    <script src="main.js" defer></script>
+    <title>Suma2 Games</title>
 </head>
 
 <body>
-    <menu>
-        <img src="imatges/logo-petit.png" alt="S2" id="logo-petit">
-        <a href="#" class="btn-nav home">HOME</a>
-        <a href="aboutus.html" class="btn-nav">QUI SOM?</a>
-        <a href="jocs.html" class="btn-nav">HISTÒRIA</a>
-        <a href="imatges.html" class="btn-nav">JOCS</a>
-        <a href="noticies.html" class="btn-nav">NOTÍCIES</a>
-        <a href="contacte.html" class="btn-nav">CONTACTE</a>
-    </menu>
-    <header id="portada">
-        <img src="imatges/logo-gran.png" alt="Suma2 Games" id="logo-gran">
-        <h2 class="claim"></h2>
-    </header>
-    <main>
-        <section class="card principal">
-            <p>NOU LLANÇAMENT · EDICIÓ FÍSICA</p>
-            <h1>DOPAMINE: LA VIDA EN UN LIKE</h1>
-            <p></p>
-            <p class="num-jugadors"></p>
-            <p class="temps"></p>
-            <p class="edat"></p>
+    <div class="banner">
+        <p>Jocs de taula per compartir, competir i riure amb els amics</p>
+    </div>
 
-            <a href="" class="enllac-dopamine"></a>
-            <a href="" class="compra"></a>
-        </section class="card">
-        <section id="jocs">
-            <h2>ELS MÉS JUGATS A TAULA</h2>
-            <h1>JOCS DESTACATS</h1>
-            <a href="jocs.html">Veure tot el catàleg</a>
-            <article id="joc1" class="joc">
-                <img src="" alt="">
-                <h5>joc 1</h5>
-                <p>texto</p>
-                <p class="data"></p>
-                <button class="afegir-carrito"></button>
-            </article>
-            <article id="joc2" class="joc">
-                <img src="" alt="">
-                <h5>joc 2</h5>
-                <p>texto</p>
-                <p class="data"></p>
-                <button class="afegir-carrito"></button>
-            </article>
-            <article id="joc3" class="joc">
-                <img src="" alt="">
-                <h5>joc 3</h5>
-                <p>texto</p>
-                <p class="data"></p>
-                <button class="afegir-carrito"></button>
-            </article>
+    <header>
+        <nav aria-label="Navegació principal">
+            <a href="index.html" aria-label="Suma2 Games, inici">
+                <img src="imatges/logo-petit.png" alt="Suma2" id="logo-petit">
+            </a>
+            <a href="index.html" class="btn-nav home" aria-current="page">INICI</a>
+            <a href="secundaries/aboutus.html" class="btn-nav">QUI SOM?</a>
+            <a href="secundaries/aboutus.html" class="btn-nav">HISTÒRIA</a>
+            <a href="secundaries/jocs.html" class="btn-nav">JOCS</a>
+            <a href="secundaries/faq.html" class="btn-nav">NOTÍCIES</a>
+            <a href="secundaries/contacte.html" class="btn-nav">CONTACTE</a>
+        </nav>
+
+        <div id="portada">
+            <img src="imatges/logo-gran.png" alt="Suma2 Games" id="logo-gran">
+            <p class="claim">Jocs de taula per fer colla</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="card principal" aria-labelledby="titol-dopamine">
+            <div class="contingut-principal">
+                <p class="etiqueta">NOU LLANÇAMENT · EDICIÓ FÍSICA</p>
+                <h1 id="titol-dopamine">DOPAMINE: LA VIDA EN UN LIKE</h1>
+                <p>Converteix-te en l'influencer més viral del grup. Sobreviu als directes dels teus amics i evita la
+                    cancel·lació en aquest joc ràpid on qualsevol detall pot fer-te perdre likes.</p>
+                <ul class="detalls-joc" aria-label="Característiques del joc">
+                    <li><img src="imatges/jugadors.png" alt=""> 3–6 jugadors</li>
+                    <li><img src="imatges/rellotge.png" alt=""> 30 min</li>
+                    <li><img src="imatges/estrella.png" alt=""> +14 anys</li>
+                </ul>
+                <div class="accions-principal">
+                    <a href="secundaries/jocs.html" class="enllac-dopamine">DESCOBREIX EL JOC</a>
+                    <a href="secundaries/jocs.html" class="compra">AFEGEIX-LO A LA CISTELLA · 24,95 €</a>
+                </div>
+            </div>
+            <img src="imatges/cartes.png" alt="Cartes del joc Dopamine" class="imatge-principal">
         </section>
-        <section class="card-marro">
-            <h4>text</h4>
-            <h1>sdfsdf</h1>
-            <p>dsfsf</p>
-            <form action="">
-                <input type="text">
-                <button></button>
+
+        <section id="jocs" aria-labelledby="titol-jocs">
+            <header class="capcalera-jocs">
+                <div>
+                    <p class="sobretitol">ELS MÉS JUGATS A TAULA</p>
+                    <h2 id="titol-jocs">JOCS DESTACATS</h2>
+                </div>
+                <a href="secundaries/jocs.html">Veure tot el catàleg <span aria-hidden="true">→</span></a>
+            </header>
+
+            <ul class="llista-jocs">
+                <li>
+                    <article id="joc1" class="joc">
+                        <div class="capcalera-carta">
+                            <p class="categoria party-game">PARTY GAME</p>
+                            <p class="preu">24,95 €</p>
+                        </div>
+                        <div class="icona-joc"><img src="imatges/estrella.png" alt=""></div>
+                        <h3>DOPAMINE</h3>
+                        <p>Guanya seguidors, esquiva les polèmiques i converteix-te en la persona més viral de la taula.</p>
+                        <p class="data">3–6 jugadors · 30 min <span>+14 anys</span></p>
+                        <a href="secundaries/jocs.html" class="afegir-carrito">AFEGEIX-LO</a>
+                    </article>
+                </li>
+
+                <li>
+                    <article id="joc2" class="joc">
+                        <div class="capcalera-carta">
+                            <p class="categoria distribucio-social">DIVERSIÓ SOCIAL</p>
+                            <p class="preu">27,95 €</p>
+                        </div>
+                        <div class="icona-joc"><img src="imatges/idioma.png" alt=""></div>
+                        <h3>DEVIL'S HUNT</h3>
+                        <p>Descobreix qui menteix i qui diu la veritat en aquesta caça de dimonis plena de girs inesperats.</p>
+                        <p class="data">4–8 jugadors · 25 min <span>+12 anys</span></p>
+                        <a href="secundaries/jocs.html" class="afegir-carrito">AFEGEIX-LO</a>
+                    </article>
+                </li>
+
+                <li>
+                    <article id="joc3" class="joc">
+                        <div class="capcalera-carta">
+                            <p class="categoria estrategia-rapida">ESTRATÈGIA RÀPIDA</p>
+                            <p class="preu">27,95 €</p>
+                        </div>
+                        <div class="icona-joc"><img src="imatges/cartes.png" alt=""></div>
+                        <h3>CAOS A LA TAULA</h3>
+                        <p>Combina les teves cartes, prepara una bona jugada i deixa els teus rivals sense resposta.</p>
+                        <p class="data">2–5 jugadors · 20 min <span>+10 anys</span></p>
+                        <a href="secundaries/jocs.html" class="afegir-carrito">AFEGEIX-LO</a>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section class="card-marro" aria-labelledby="titol-newsletter">
+            <p class="sobretitol">ACCÉS VIP A LA BOTIGA</p>
+            <h2 id="titol-newsletter">UNEIX-TE A LA COLLA</h2>
+            <p>Rep invitacions per provar prototips, descobreix els llançaments abans que ningú i gaudeix de zero spam
+                (promès).</p>
+            <form action="#" method="post">
+                <input id="email" name="email" type="email" placeholder="el-teu-correu@example.com"
+                    aria-label="La teva adreça electrònica" required>
+                <button type="submit">M'HI APUNTO!</button>
             </form>
         </section>
     </main>
+
     <footer>
-        <img src="imatges/logo-petit.png" alt="">
-        <h2>SUMA2 GAMES</h2>
-        <h3>fsdfsd</h3>
-        <img src="" alt="instagram">
-        <img src="" alt="tiktok">
-        <p>copyright</p>
+        <a href="index.html" class="marca-footer">
+            <img src="imatges/logo-petit.png" alt="Suma2 Games">
+            <span><strong>SUMA2 GAMES</strong><br>Roll the dice, roast your friends.</span>
+        </a>
+        <nav class="xarxes" aria-label="Xarxes socials">
+            <a href="https://www.instagram.com/" aria-label="Instagram">Instagram</a>
+            <a href="https://www.tiktok.com/" aria-label="TikTok">TikTok</a>
+        </nav>
+        <p>© 2026 SUMA2 GAMES</p>
     </footer>
 </body>
 
