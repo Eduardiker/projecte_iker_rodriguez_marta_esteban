@@ -1,11 +1,21 @@
-:root {
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+root {
     --fons-crema: #f5eed8;
     --fons-targeta: #c9c2ad;
-
+    --fons-pastilla: #eae4d2;
+    --marro-fosc: #2c1b07;
+    --marro-coure: #9a5b13;
 }
 
 *{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+
+body {
+    background-color: var(--fons-crema);
+    color: var(--marro-fosc);
+ font-family: 'Plus Jakarta Sans', sans-serif;
 }
