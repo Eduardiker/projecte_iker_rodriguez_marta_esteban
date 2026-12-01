@@ -229,4 +229,135 @@ header > nav {
     transform: rotate(4deg);
 }
 
+/*jocs*/
+#jocs {
+    margin: 70px auto 50px;
+    width: 1500px;
+    
+}
 
+.capcalera-jocs {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.sobretitol {
+    color: var(--marro-coure);
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#titol-jocs {
+    font-size: 50px;
+    margin-bottom: 12px;
+    font-family: "Jockey One", Arial, sans-serif;
+    letter-spacing: 0.5px;
+    font-weight: 50;
+}
+
+.capcalera-jocs > a {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.llista-jocs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.llista-jocs > li {
+  flex: 1 1 280px;
+  display: flex;
+}
+
+.joc {
+  background-color: var(--fons-targeta);
+  border-radius: 14px;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.capcalera-carta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.categoria {
+  background-color: var(--marro-fosc);
+  color: var(--fons-pagina);
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.preu {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.icona-joc {
+  background-color: var(--fons-pagina);
+  border-radius: 6px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icona-joc img {
+  width: 45px;
+  height: 45px;
+}
+
+.joc > h3 {
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.joc > p:not(.data) {
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+.data {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--marro-fosc);
+}
+
+.data span {
+  color: var(--marro-coure);
+}
+
+.afegir-carrito {
+  background-color: var(--marro-fosc);
+  color: var(--fons-pagina);
+  text-align: center;
+  padding: 11px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.afegir-carrito:hover {
+  background-color: var(--marro-coure);
+}
