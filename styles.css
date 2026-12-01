@@ -6,6 +6,7 @@
     --fons-targeta: #C7C3A7;
     --marro-fosc: #3A230A;
     --marro-coure: #B96E29;
+    --gris: #7E9082;
 }
 
 *{
@@ -292,7 +293,7 @@ header > nav {
 /*jocs*/
 #jocs {
     margin: 70px auto 50px;
-    width: 1500px;
+    max-width: 1500px;
     
 }
 
@@ -318,106 +319,133 @@ header > nav {
     font-family: "Jockey One", Arial, sans-serif;
     letter-spacing: 0.5px;
     font-weight: 50;
+    color: var(--marro-fosc);
 }
 
 .capcalera-jocs > a {
-  font-size: 14px;
-  font-weight: bold;
+    font-weight: bold;
+    color: var(--marro-fosc);
+    font-size: 20px;
 }
 
 .llista-jocs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
 }
 
 .llista-jocs > li {
-  flex: 1 1 280px;
-  display: flex;
+    flex: 1 1 280px;
+    display: flex;
 }
 
 .joc {
-  background-color: var(--fons-targeta);
-  border-radius: 14px;
-  padding: 20px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+    background-color: var(--fons-targeta);
+    border-radius: 24px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
 }
 
 .capcalera-carta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-family: "Jockey One", Arial, sans-serif;
+    letter-spacing: 2px;
 }
 
 .categoria {
-  background-color: var(--marro-fosc);
-  color: var(--fons-pagina);
-  font-size: 11px;
-  font-weight: bold;
-  text-transform: uppercase;
-  padding: 5px 10px;
-  border-radius: 6px;
+    font-size: 17px;
+    padding: 6px 20px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    color: var(--fons-pagina);
+    margin: 10px 0px 0px 11px;
+
+
+}
+
+.party-game {
+    background-color: var(--marro-fosc);
+}
+
+.distribucio-social {
+    background-color: var(--marro-coure);
+}
+
+.estrategia-rapida{
+    background-color: var(--gris);
 }
 
 .preu {
-  font-size: 15px;
-  font-weight: bold;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-right: 5px;
 }
 
 .icona-joc {
-  background-color: var(--fons-pagina);
-  border-radius: 6px;
-  height: 110px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    background-color: var(--fons-pagina);
+    border-radius: 15px;
+    height: 300px;
+    width: 410px;
+    margin: 5px auto;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
 }
 
 .icona-joc img {
-  width: 45px;
-  height: 45px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 
 .joc > h3 {
-  font-size: 20px;
-  text-transform: uppercase;
+    font-size: 25px;
+    font-family: "Jockey One", Arial, sans-serif;
+    letter-spacing: 2px;
+    margin-left: 12px;
 }
 
 .joc > p:not(.data) {
-  font-size: 14px;
-  flex-grow: 1;
+    font-size: 18px;
+    flex-grow: 1;
+    margin-left: 12px;
 }
 
 .data {
-  font-size: 12px;
-  font-weight: bold;
-  text-transform: uppercase;
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  padding-top: 8px;
-  border-top: 1px solid var(--marro-fosc);
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    margin-left: 12px;
+    border-top: 1px solid var(--marro-fosc);
 }
 
 .data span {
-  color: var(--marro-coure);
+    color: var(--marro-coure);
 }
 
 .afegir-carrito {
-  background-color: var(--marro-fosc);
-  color: var(--fons-pagina);
-  text-align: center;
-  padding: 11px;
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: bold;
-  text-transform: uppercase;
+    background-color: var(--marro-fosc);
+    color: var(--fons-pagina);
+    text-align: center;
+    padding: 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .afegir-carrito:hover {
-  background-color: var(--marro-coure);
+    background-color: var(--marro-coure);
 }
