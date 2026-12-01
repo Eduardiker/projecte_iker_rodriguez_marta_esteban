@@ -25,6 +25,17 @@
             <a href="jocs.html" class="btn-nav">JOCS</a>
             <a href="faq.html" class="btn-nav">NOTÍCIES</a>
             <a href="contacte.html" class="btn-nav" aria-current="page">CONTACTE</a>
+
+            <details class="selector-idioma">
+                <summary aria-label="Seleccionar idioma">
+                    <img src="../imatges/idioma.png" alt="">
+                </summary>
+                <ul class="llista-idiomes">
+                    <li><a href="contacte.html" lang="ca" aria-current="true">Català</a></li>
+                    <li><a href="../index.html" lang="es">Español</a></li>
+                    <li><a href="../index.html" lang="en">English</a></li>
+                </ul>
+            </details>
         </nav>
 
         <div id="portada">
@@ -48,7 +59,7 @@
                 <p>Omple el formulari i deixa'ns les teves dades perquè puguem respondre't.</p>
             </header>
 
-            <form action="#" method="post">
+            <form>
                 <label for="nom">Nom</label>
                 <input id="nom" name="nom" type="text" autocomplete="name" required>
 
@@ -67,11 +78,11 @@
                 <label for="missatge">Missatge</label>
                 <textarea id="missatge" name="missatge" rows="6" required></textarea>
 
-                <button type="submit">ENVIA EL MISSATGE</button>
+                <button type="button">ENVIA EL MISSATGE</button>
             </form>
 
-            <p class="nota-formulari">El formulari encara no està connectat a un servei d'enviament. Per ara, el
-                missatge no s'enviarà.</p>
+            <p class="nota-formulari">El formulari és una demostració i no envia missatges. No hi introdueixis dades
+                personals.</p>
         </section>
 
         <section aria-labelledby="titol-ajuda">
@@ -88,7 +99,10 @@
             <img src="../imatges/logo-petit.png" alt="Suma2 Games">
             <span><strong>SUMA2 GAMES</strong><br>Roll the dice, roast your friends.</span>
         </a>
-        <nav class="xarxes" aria-label="Xarxes socials">
+        <nav class="xarxes" aria-label="Enllaços i xarxes socials">
+            <a href="imatges.html">Galeria</a>
+            <a href="pprivacitat.html">Privacitat</a>
+            <a href="contacte.html" aria-current="page">Contacte</a>
             <a href="https://www.instagram.com/" aria-label="Instagram">Instagram</a>
             <a href="https://www.tiktok.com/" aria-label="TikTok">TikTok</a>
         </nav>
