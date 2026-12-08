@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../styles.css">
     <script src="../main.js" defer></script>
-    <title>Notícies i preguntes freqüents | Suma2 Games</title>
+    <title>Preguntes freqüents | Suma2 Games</title>
 </head>
 
 <body>
@@ -23,7 +23,7 @@
             <a href="aboutus.html" class="btn-nav">QUI SOM?</a>
             <a href="aboutus.html#historia" class="btn-nav">HISTÒRIA</a>
             <a href="jocs.html" class="btn-nav">JOCS</a>
-            <a href="faq.html" class="btn-nav" aria-current="page">NOTÍCIES</a>
+            <a href="faq.html" class="btn-nav" aria-current="page">FAQ</a>
             <a href="contacte.html" class="btn-nav">CONTACTE</a>
 
             <details class="selector-idioma">
@@ -44,76 +44,66 @@
         </div>
     </header>
 
-    <main>
-        <section class="pagina-intro" aria-labelledby="titol-faq">
-            <p class="sobretitol">NOVETATS I RESPOSTES</p>
-            <h1 id="titol-faq">NOTÍCIES I PREGUNTES FREQÜENTS</h1>
-            <p>Informa't sobre el projecte i resol els dubtes més habituals abans de preparar la pròxima partida.</p>
-        </section>
-
-        <section aria-labelledby="titol-novetats">
-            <header>
-                <p class="sobretitol">AL DIA</p>
-                <h2 id="titol-novetats">NOVETATS DE SUMA2</h2>
-            </header>
-            <article>
-                <h3>Descobreix el catàleg</h3>
-                <p>Ja pots consultar les propostes de joc i les seves característiques a la pàgina de <a
-                        href="jocs.html">jocs</a>.</p>
-            </article>
-            <article>
-                <h3>Una ullada als materials</h3>
-                <p>Hem reunit els elements gràfics del projecte a la <a href="imatges.html">galeria</a>.</p>
-            </article>
-        </section>
-
-        <section aria-labelledby="titol-preguntes">
-            <header>
+    <main class="pagina-interior preguntes-frequents">
+        <section class="card principal pagina-intro" aria-labelledby="titol-faq">
+            <div class="contingut-principal">
                 <p class="sobretitol">TENS UN DUBTE?</p>
-                <h2 id="titol-preguntes">PREGUNTES FREQÜENTS</h2>
-            </header>
-            <details>
-                <summary>Quins jocs puc trobar a Suma2?</summary>
-                <p>El catàleg inclou Dopamine, Devil's Hunt i Caos a la Taula. Trobaràs el nombre de jugadors, la
-                    durada i l'edat recomanada a la <a href="jocs.html">pàgina de jocs</a>.</p>
-            </details>
-            <details>
-                <summary>Necessito experiència per jugar-hi?</summary>
-                <p>No cal experiència prèvia. Tria el joc segons el grup i llegiu les instruccions abans de començar.</p>
-            </details>
-            <details>
-                <summary>Es poden comprar o rebre els jocs?</summary>
-                <p>Aquest lloc és un projecte acadèmic de mostra. No s'hi processen compres ni s'hi gestionen
-                    enviaments.</p>
-            </details>
-            <details>
-                <summary>Com us puc fer arribar una pregunta o una proposta?</summary>
-                <p>Pots consultar la pàgina de <a href="contacte.html">contacte</a>. El formulari és una demostració i
-                    encara no envia missatges.</p>
-            </details>
-            <details>
-                <summary>Què feu amb les dades del formulari?</summary>
-                <p>El formulari no està connectat a cap servei i aquesta web no desa les dades introduïdes. Consulta la
-                    <a href="pprivacitat.html">política de privacitat</a> per a més informació.
-                </p>
-            </details>
+                <h1 id="titol-faq">PREGUNTES FREQÜENTS</h1>
+                <p>Resolem els dubtes més habituals perquè pugueu preparar la pròxima partida.</p>
+            </div>
         </section>
 
-        <section aria-labelledby="titol-enllacos">
-            <header>
-                <p class="sobretitol">SEGUEIX EXPLORANT</p>
-                <h2 id="titol-enllacos">ENLLAÇOS D'INTERÈS</h2>
+        <section class="seccio-preguntes" aria-labelledby="titol-preguntes">
+            <header class="capcalera-jocs">
+                <div>
+                    <p class="sobretitol">RESPOSTES CLARES I RÀPIDES</p>
+                    <h2 id="titol-preguntes">LES VOSTRES PREGUNTES</h2>
+                </div>
             </header>
-            <ul>
+            <ul class="llista-jocs preguntes-faq">
                 <li>
-                    <a href="https://boardgamegeek.com/" target="_blank" rel="noopener noreferrer">BoardGameGeek</a>
-                    — catàleg, ressenyes i informació de jocs de taula d'arreu del món.
+                    <details class="joc">
+                        <summary>Quins jocs puc trobar a Suma2?</summary>
+                        <p>El catàleg inclou Dopamine, Devil's Hunt i Caos a la Taula. Trobaràs el nombre de jugadors,
+                            la durada i l'edat recomanada a la <a href="jocs.html">pàgina de jocs</a>.</p>
+                    </details>
                 </li>
                 <li>
-                    <a href="https://boardgamearena.com/" target="_blank" rel="noopener noreferrer">Board Game Arena</a>
-                    — plataforma per descobrir i jugar a jocs de taula en línia.
+                    <details class="joc">
+                        <summary>Necessito experiència per jugar-hi?</summary>
+                        <p>No cal experiència prèvia. Tria el joc segons el grup i llegiu les instruccions abans de
+                            començar.</p>
+                    </details>
+                </li>
+                <li>
+                    <details class="joc">
+                        <summary>Es poden comprar o rebre els jocs?</summary>
+                        <p>Aquest lloc és un projecte acadèmic de mostra. No s'hi processen compres ni s'hi gestionen
+                            enviaments.</p>
+                    </details>
+                </li>
+                <li>
+                    <details class="joc">
+                        <summary>Com us puc fer arribar una pregunta o una proposta?</summary>
+                        <p>Pots consultar la pàgina de <a href="contacte.html">contacte</a>. El formulari és una
+                            demostració i encara no envia missatges.</p>
+                    </details>
+                </li>
+                <li>
+                    <details class="joc">
+                        <summary>Què feu amb les dades del formulari?</summary>
+                        <p>El formulari no està connectat a cap servei i aquesta web no desa les dades introduïdes.
+                            Consulta la <a href="pprivacitat.html">política de privacitat</a> per a més informació.</p>
+                    </details>
                 </li>
             </ul>
+        </section>
+
+        <section class="card-marro crida-accio" aria-labelledby="titol-contacte-faq">
+            <p class="sobretitol">ENCARA TENS DUBTES?</p>
+            <h2 id="titol-contacte-faq">PARLEM-NE</h2>
+            <p>Si no has trobat la resposta, escriu-nos i mirarem d'ajudar-te.</p>
+            <a href="contacte.html" class="enllac-dopamine">VES A CONTACTE</a>
         </section>
     </main>
 
