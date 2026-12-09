@@ -548,7 +548,6 @@ footer {
   gap: 12px;
 }
 
-
 .xarxes a {
   background-color: var(--marro-coure);
   color: var(--fons-pagina);
@@ -557,7 +556,6 @@ footer {
   font-size: 13px;
   font-weight: bold;
 }
-
 
 footer > p {
   font-size: 12px;
