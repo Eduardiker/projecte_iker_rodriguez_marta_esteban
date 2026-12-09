@@ -23,7 +23,7 @@
             <a href="aboutus.html" class="btn-nav">QUI SOM?</a>
             <a href="aboutus.html#historia" class="btn-nav">HISTÒRIA</a>
             <a href="jocs.html" class="btn-nav">JOCS</a>
-            <a href="faq.html" class="btn-nav">NOTÍCIES</a>
+            <a href="faq.html" class="btn-nav">FAQ</a>
             <a href="contacte.html" class="btn-nav" aria-current="page">CONTACTE</a>
 
             <details class="selector-idioma">
@@ -44,53 +44,64 @@
         </div>
     </header>
 
-    <main>
-        <section class="pagina-intro" aria-labelledby="titol-contacte">
-            <p class="sobretitol">SOM TOT ORELLES</p>
-            <h1 id="titol-contacte">PARLEM?</h1>
-            <p>Tens algun dubte sobre els nostres jocs, una comanda o vols proposar-nos alguna cosa? Escriu-nos i
-                explica'ns com et podem ajudar.</p>
+    <main class="pagina-interior contacte">
+        <section class="card principal pagina-intro" aria-labelledby="titol-contacte">
+            <div class="contingut-principal">
+                <p class="sobretitol">SOM TOT ORELLES</p>
+                <h1 id="titol-contacte">PARLEM?</h1>
+                <p>Tens algun dubte sobre els nostres jocs, una comanda o vols proposar-nos alguna cosa? Escriu-nos i
+                    explica'ns com et podem ajudar.</p>
+            </div>
         </section>
 
-        <section class="seccio-contacte" aria-labelledby="titol-formulari">
+        <section class="seccio-contacte joc" aria-labelledby="titol-formulari">
             <header>
                 <p class="sobretitol">ESCRIU-NOS</p>
                 <h2 id="titol-formulari">ENVIA'NS UN MISSATGE</h2>
                 <p>Omple el formulari i deixa'ns les teves dades perquè puguem respondre't.</p>
             </header>
 
-            <form>
-                <label for="nom">Nom</label>
-                <input id="nom" name="nom" type="text" autocomplete="name" required>
+            <form aria-describedby="nota-formulari">
+                <div class="camp-formulari">
+                    <label for="nom">Nom</label>
+                    <input id="nom" name="nom" type="text" autocomplete="name" required>
+                </div>
 
-                <label for="email">Correu electrònic</label>
-                <input id="email" name="email" type="email" autocomplete="email" required>
+                <div class="camp-formulari">
+                    <label for="email">Correu electrònic</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
 
-                <label for="motiu">Motiu de contacte</label>
-                <select id="motiu" name="motiu" required>
-                    <option value="" selected disabled>Tria una opció</option>
-                    <option value="jocs">Informació sobre els jocs</option>
-                    <option value="comanda">Comanda o enviament</option>
-                    <option value="proposta">Proposta o col·laboració</option>
-                    <option value="altre">Altres consultes</option>
-                </select>
+                <div class="camp-formulari">
+                    <label for="motiu">Motiu de contacte</label>
+                    <select id="motiu" name="motiu" required>
+                        <option value="" selected disabled>Tria una opció</option>
+                        <option value="jocs">Informació sobre els jocs</option>
+                        <option value="comanda">Comanda o enviament</option>
+                        <option value="proposta">Proposta o col·laboració</option>
+                        <option value="altre">Altres consultes</option>
+                    </select>
+                </div>
 
-                <label for="missatge">Missatge</label>
-                <textarea id="missatge" name="missatge" rows="6" required></textarea>
+                <div class="camp-formulari missatge-formulari">
+                    <label for="missatge">Missatge</label>
+                    <textarea id="missatge" name="missatge" rows="6" required></textarea>
+                </div>
 
-                <button type="button">ENVIA EL MISSATGE</button>
+                <button type="button" class="enllac-dopamine">ENVIA EL MISSATGE</button>
             </form>
 
-            <p class="nota-formulari">El formulari és una demostració i no envia missatges. No hi introdueixis dades
+            <p id="nota-formulari" class="nota-formulari">El formulari és una demostració i no envia missatges. No hi introdueixis dades
                 personals.</p>
         </section>
 
-        <section aria-labelledby="titol-ajuda">
+        <section class="card-marro crida-accio ajuda-contacte" aria-labelledby="titol-ajuda">
             <header>
                 <p class="sobretitol">ABANS D'ESCRIURE'NS</p>
                 <h2 id="titol-ajuda">POTSER JA TENIM LA RESPOSTA</h2>
             </header>
-            <p>Si tens un dubte habitual, consulta les <a href="faq.html">preguntes freqüents</a>.</p>
+            <p>Si tens un dubte habitual, consulta les preguntes freqüents.</p>
+            <a href="faq.html" class="enllac-dopamine">CONSULTA LES FAQ</a>
         </section>
     </main>
 

@@ -23,7 +23,7 @@
             <a href="aboutus.html" class="btn-nav" aria-current="page">QUI SOM?</a>
             <a href="aboutus.html#historia" class="btn-nav">HISTÒRIA</a>
             <a href="jocs.html" class="btn-nav">JOCS</a>
-            <a href="faq.html" class="btn-nav">NOTÍCIES</a>
+            <a href="faq.html" class="btn-nav">FAQ</a>
             <a href="contacte.html" class="btn-nav">CONTACTE</a>
 
             <details class="selector-idioma">
@@ -44,24 +44,32 @@
         </div>
     </header>
 
-    <main>
-        <section class="pagina-intro" aria-labelledby="titol-about">
-            <p class="sobretitol">DARRERE DE CADA PARTIDA</p>
-            <h1 id="titol-about">SOM SUMA2 GAMES</h1>
-            <p>Creem jocs de taula per reunir la gent al voltant de la taula. Ens agraden les partides amb decisions
-                inesperades, rivalitats amistoses i moltes històries per recordar després.</p>
+    <main class="pagina-interior about-us">
+        <section class="card principal pagina-intro" aria-labelledby="titol-about">
+            <div class="contingut-principal">
+                <p class="sobretitol">DARRERE DE CADA PARTIDA</p>
+                <h1 id="titol-about">SOM SUMA2 GAMES</h1>
+                <p>Creem jocs de taula per reunir la gent al voltant de la taula. Ens agraden les partides amb decisions
+                    inesperades, rivalitats amistoses i moltes històries per recordar després.</p>
+            </div>
         </section>
 
-        <section id="historia" aria-labelledby="titol-historia">
+        <section id="historia" class="historia" aria-labelledby="titol-historia">
             <header>
                 <p class="sobretitol">LA NOSTRA HISTÒRIA</p>
                 <h2 id="titol-historia">UNA IDEA QUE ES JUGA EN COMPANYIA</h2>
             </header>
-            <p>Suma2 Games neix de les ganes de convertir una bona estona entre amics en una partida que tothom vulgui
-                repetir. Dissenyem jocs accessibles, dinàmics i pensats per compartir, tant si jugues sovint com si
-                aquesta és la primera partida.</p>
-            <p>Cada joc és una nova excusa per reunir la colla, posar a prova l'enginy i veure qui acaba rient l'últim.
-            </p>
+            <div class="historia-text">
+                <article class="joc">
+                    <p>Suma2 Games neix de les ganes de convertir una bona estona entre amics en una partida que tothom
+                        vulgui repetir. Dissenyem jocs accessibles, dinàmics i pensats per compartir, tant si jugues
+                        sovint com si aquesta és la primera partida.</p>
+                </article>
+                <article class="joc">
+                    <p>Cada joc és una nova excusa per reunir la colla, posar a prova l'enginy i veure qui acaba rient
+                        l'últim.</p>
+                </article>
+            </div>
         </section>
 
         <section aria-labelledby="titol-valors">
@@ -69,21 +77,21 @@
                 <p class="sobretitol">EL QUE ENS MOU</p>
                 <h2 id="titol-valors">JUGAR, COMPARTIR, REPETIR</h2>
             </header>
-            <ul class="valors">
+            <ul class="llista-jocs valors">
                 <li>
-                    <article>
+                    <article class="joc">
                         <h3>Per a tothom</h3>
                         <p>Regles fàcils d'aprendre i moments en què tothom pot participar.</p>
                     </article>
                 </li>
                 <li>
-                    <article>
+                    <article class="joc">
                         <h3>Millor en colla</h3>
                         <p>Jocs que conviden a parlar, riure i jugar plegats.</p>
                     </article>
                 </li>
                 <li>
-                    <article>
+                    <article class="joc">
                         <h3>Cada partida és diferent</h3>
                         <p>Decisions, girs i interaccions perquè sempre hi hagi ganes de tornar-hi.</p>
                     </article>
@@ -91,7 +99,7 @@
             </ul>
         </section>
 
-        <section class="card-marro" aria-labelledby="titol-cta">
+        <section class="card-marro crida-accio" aria-labelledby="titol-cta">
             <p class="sobretitol">TENS GANES DE JUGAR?</p>
             <h2 id="titol-cta">TROBA EL TEU PROPER JOC</h2>
             <p>Descobreix el catàleg de Suma2 Games i prepara la taula per a la pròxima partida.</p>

@@ -23,7 +23,7 @@
             <a href="aboutus.html" class="btn-nav">QUI SOM?</a>
             <a href="aboutus.html#historia" class="btn-nav">HISTÒRIA</a>
             <a href="jocs.html" class="btn-nav">JOCS</a>
-            <a href="faq.html" class="btn-nav">NOTÍCIES</a>
+            <a href="faq.html" class="btn-nav">FAQ</a>
             <a href="contacte.html" class="btn-nav">CONTACTE</a>
 
             <details class="selector-idioma">
@@ -44,52 +44,62 @@
         </div>
     </header>
 
-    <main>
-        <section class="pagina-intro" aria-labelledby="titol-galeria">
-            <p class="sobretitol">DINS I FORA DE LA CAPSA</p>
-            <h1 id="titol-galeria">GALERIA SUMA2</h1>
-            <p>Una mostra de la identitat i els materials que acompanyen les nostres partides. Fes una ullada als
-                detalls i descobreix els jocs del catàleg.</p>
+    <main class="pagina-interior galeria">
+        <section class="card principal pagina-intro" aria-labelledby="titol-galeria">
+            <div class="contingut-principal">
+                <p class="sobretitol">DINS I FORA DE LA CAPSA</p>
+                <h1 id="titol-galeria">GALERIA SUMA2</h1>
+                <p>Una mostra de la identitat i els materials que acompanyen les nostres partides. Fes una ullada als
+                    detalls i descobreix els jocs del catàleg.</p>
+            </div>
         </section>
 
         <section aria-labelledby="titol-galeria-jocs">
-            <header>
-                <p class="sobretitol">IMATGES DEL PROJECTE</p>
-                <h2 id="titol-galeria-jocs">DETALLS DE LA PARTIDA</h2>
+            <header class="capcalera-jocs">
+                <div>
+                    <p class="sobretitol">IMATGES DEL PROJECTE</p>
+                    <h2 id="titol-galeria-jocs">DETALLS DE LA PARTIDA</h2>
+                </div>
             </header>
-            <ul class="llista-jocs">
+            <ul class="llista-jocs imatges-galeria">
                 <li>
-                    <figure class="joc">
+                    <figure class="joc imatge-galeria">
                         <img src="../imatges/cartes.png" alt="Cartes del joc Dopamine">
                         <figcaption><strong>Dopamine</strong> — cartes per competir per l'atenció de la taula.</figcaption>
                     </figure>
                 </li>
                 <li>
-                    <figure class="joc">
+                    <figure class="joc imatge-galeria">
                         <img src="../imatges/estrella.png" alt="Icona d'estrella de Suma2 Games">
                         <figcaption><strong>Una mica de sort</strong> — la icona que acompanya els nostres jocs.</figcaption>
                     </figure>
                 </li>
                 <li>
-                    <figure class="joc">
+                    <figure class="joc imatge-galeria">
                         <img src="../imatges/jugadors.png" alt="Icona que representa els jugadors">
                         <figcaption><strong>La colla</strong> — partides pensades per compartir amb altres jugadors.</figcaption>
                     </figure>
                 </li>
                 <li>
-                    <figure class="joc">
+                    <figure class="joc imatge-galeria">
                         <img src="../imatges/rellotge.png" alt="Icona de temps de partida">
                         <figcaption><strong>Partides àgils</strong> — consulteu la durada estimada de cada joc.</figcaption>
                     </figure>
                 </li>
                 <li>
-                    <figure class="joc">
+                    <figure class="joc imatge-galeria">
                         <img src="../imatges/logo-gran.png" alt="Logotip de Suma2 Games">
                         <figcaption><strong>La marca</strong> — jocs de taula per fer colla.</figcaption>
                     </figure>
                 </li>
             </ul>
-            <p>Vols conèixer millor les propostes? Consulta el <a href="jocs.html">catàleg de jocs</a>.</p>
+        </section>
+
+        <section class="card-marro crida-accio" aria-labelledby="titol-galeria-cta">
+            <p class="sobretitol">PREPARA LA PRÒXIMA PARTIDA</p>
+            <h2 id="titol-galeria-cta">TROBA EL TEU JOC</h2>
+            <p>Vols conèixer millor les propostes? Explora el catàleg de Suma2 Games.</p>
+            <a href="jocs.html" class="enllac-dopamine">VEURE ELS JOCS</a>
         </section>
     </main>
 

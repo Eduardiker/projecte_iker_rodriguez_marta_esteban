@@ -514,6 +514,231 @@ header > nav {
   color: var(--marro-fosc);
 }
 
+/* pàgines interiors */
+.pagina-interior {
+    padding: 0 20px;
+}
+
+.pagina-interior > section:not(.card-marro) {
+    max-width: 1500px;
+    margin: 55px auto;
+}
+
+.pagina-interior .card.principal {
+    width: 100%;
+    min-height: 280px;
+    margin: 30px auto 55px;
+}
+
+.pagina-interior h1,
+.pagina-interior h2 {
+    font-family: "Jockey One", Arial, sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.pagina-interior h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    margin-bottom: 12px;
+}
+
+.pagina-interior h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    margin-bottom: 18px;
+}
+
+.pagina-interior .pagina-intro .sobretitol {
+    color: var(--marro-coure);
+}
+
+.pagina-interior .pagina-intro .contingut-principal > p:not(.sobretitol) {
+    font-size: 20px;
+    line-height: 1.75;
+}
+
+.historia-text {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.historia-text .joc > p {
+    flex-grow: 0;
+    line-height: 1.75;
+    margin-left: 0;
+}
+
+.galeria .imatges-galeria {
+    gap: 24px;
+}
+
+.galeria .imatges-galeria > li {
+    flex: 1 1 220px;
+}
+
+.imatge-galeria {
+    width: 100%;
+    height: 100%;
+    gap: 16px;
+}
+
+.imatge-galeria img {
+    width: 100%;
+    height: 220px;
+    padding: 16px;
+    object-fit: contain;
+    background-color: var(--fons-pagina);
+    border-radius: 15px;
+}
+
+.imatge-galeria figcaption {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.cataleg-jocs .llista-cataleg {
+    margin-top: 40px;
+}
+
+.cataleg-jocs .llista-jocs > li {
+    flex: 1 1 320px;
+}
+
+.cataleg-jocs .icona-joc {
+    width: 100%;
+    height: 220px;
+}
+
+.cataleg-jocs .joc h4 {
+    margin: 6px 0 0 12px;
+    font-family: "Jockey One", Arial, sans-serif;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+
+.cataleg-jocs .joc > p:not(.data) {
+    line-height: 1.6;
+}
+
+.enllacos-cataleg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.preguntes-faq > li {
+    flex-basis: 420px;
+}
+
+.preguntes-faq details {
+    width: 100%;
+}
+
+.preguntes-faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    list-style: none;
+    font-family: "Jockey One", Arial, sans-serif;
+    font-size: 22px;
+}
+
+.preguntes-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.preguntes-faq summary::after {
+    content: "+";
+    color: var(--marro-coure);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 24px;
+}
+
+.preguntes-faq details[open] summary::after {
+    content: "−";
+}
+
+.preguntes-faq details.joc > p {
+    flex-grow: 0;
+    line-height: 1.6;
+    margin-left: 0;
+}
+
+.preguntes-faq a {
+    color: var(--marro-fosc);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.contacte .seccio-contacte {
+    max-width: 1000px;
+}
+
+.contacte .seccio-contacte header > p:not(.sobretitol) {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.contacte .seccio-contacte form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.camp-formulari {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.camp-formulari label {
+    font-weight: 700;
+}
+
+.camp-formulari input,
+.camp-formulari select,
+.camp-formulari textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background-color: var(--fons-pagina);
+    color: var(--marro-fosc);
+    font: inherit;
+}
+
+.camp-formulari input:focus,
+.camp-formulari select:focus,
+.camp-formulari textarea:focus {
+    border-color: var(--marro-coure);
+    outline: 2px solid var(--marro-coure);
+    outline-offset: 2px;
+}
+
+.camp-formulari textarea {
+    resize: vertical;
+}
+
+.missatge-formulari {
+    grid-column: 1 / -1;
+}
+
+.contacte .seccio-contacte form button {
+    justify-self: start;
+    border: 0;
+    cursor: pointer;
+}
+
+.contacte .seccio-contacte .nota-formulari {
+    flex-grow: 0;
+    margin-left: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
 /* peu de pagina */
 footer {
   background-color: var(--marro-fosc);
@@ -559,4 +784,42 @@ footer {
 
 footer > p {
   font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    #logo-gran {
+        width: 100%;
+        max-width: 530px;
+    }
+
+    .pagina-interior {
+        padding: 0 14px;
+    }
+
+    .pagina-interior .card.principal {
+        padding: 28px 22px;
+    }
+
+    .historia-text {
+        grid-template-columns: 1fr;
+    }
+
+    .contacte .seccio-contacte form {
+        grid-template-columns: 1fr;
+    }
+
+    .missatge-formulari {
+        grid-column: auto;
+    }
+
+    footer {
+        justify-content: center;
+        padding: 28px 20px;
+        text-align: center;
+    }
+
+    .xarxes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }

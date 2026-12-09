@@ -23,7 +23,7 @@
             <a href="aboutus.html" class="btn-nav">QUI SOM?</a>
             <a href="aboutus.html#historia" class="btn-nav">HISTÒRIA</a>
             <a href="jocs.html" class="btn-nav" aria-current="page">JOCS</a>
-            <a href="faq.html" class="btn-nav">NOTÍCIES</a>
+            <a href="faq.html" class="btn-nav">FAQ</a>
             <a href="contacte.html" class="btn-nav">CONTACTE</a>
 
             <details class="selector-idioma">
@@ -44,15 +44,17 @@
         </div>
     </header>
 
-    <main>
-        <section class="pagina-intro" aria-labelledby="titol-cataleg">
-            <p class="sobretitol">TROBA EL TEU PROPER JOC</p>
-            <h1 id="titol-cataleg">EL CATÀLEG SUMA2</h1>
-            <p>Jocs ràpids, decisions inesperades i una bona excusa per reunir la colla. Explora les propostes i tria
-                la partida que més us encaixi.</p>
+    <main class="pagina-interior cataleg-jocs">
+        <section class="card principal pagina-intro" aria-labelledby="titol-cataleg">
+            <div class="contingut-principal">
+                <p class="sobretitol">TROBA EL TEU PROPER JOC</p>
+                <h1 id="titol-cataleg">EL CATÀLEG SUMA2</h1>
+                <p>Jocs ràpids, decisions inesperades i una bona excusa per reunir la colla. Explora les propostes i tria
+                    la partida que més us encaixi.</p>
+            </div>
         </section>
 
-        <section aria-labelledby="titol-jocs">
+        <section class="llista-cataleg" aria-labelledby="titol-jocs">
             <header class="capcalera-jocs">
                 <div>
                     <p class="sobretitol">TRES MANERES DE FER COLLA</p>
@@ -64,7 +66,7 @@
                 <li>
                     <article id="joc1" class="joc">
                         <div class="capcalera-carta">
-                            <p class="categoria">PARTY GAME</p>
+                            <p class="categoria party-game">PARTY GAME</p>
                             <p class="preu">24,95 €</p>
                         </div>
                         <div class="icona-joc">
@@ -88,7 +90,7 @@
                 <li>
                     <article id="joc2" class="joc">
                         <div class="capcalera-carta">
-                            <p class="categoria">DIVERSIÓ SOCIAL</p>
+                            <p class="categoria distribucio-social">DIVERSIÓ SOCIAL</p>
                             <p class="preu">27,95 €</p>
                         </div>
                         <div class="icona-joc">
@@ -112,7 +114,7 @@
                 <li>
                     <article id="joc3" class="joc">
                         <div class="capcalera-carta">
-                            <p class="categoria">ESTRATÈGIA RÀPIDA</p>
+                            <p class="categoria estrategia-rapida">ESTRATÈGIA RÀPIDA</p>
                             <p class="preu">27,95 €</p>
                         </div>
                         <div class="icona-joc">
@@ -136,8 +138,15 @@
             </ul>
         </section>
 
-        <p>Vols veure els components? Visita la <a href="imatges.html">galeria d'imatges</a> o <a
-                href="contacte.html">escriu-nos</a> si tens cap pregunta.</p>
+        <section class="card-marro crida-accio" aria-labelledby="titol-cataleg-cta">
+            <p class="sobretitol">SEGUEIX EXPLORANT</p>
+            <h2 id="titol-cataleg-cta">LA PARTIDA CONTINUA</h2>
+            <p>Descobreix els components a la galeria o escriu-nos si tens cap pregunta.</p>
+            <div class="enllacos-cataleg">
+                <a href="imatges.html" class="enllac-dopamine">VEURE LA GALERIA</a>
+                <a href="contacte.html" class="enllac-dopamine">CONTACTA'NS</a>
+            </div>
+        </section>
     </main>
 
     <footer>
