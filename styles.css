@@ -155,6 +155,57 @@ header > nav {
     box-shadow: 0 6px 14px rgba(58, 35, 10, 0.08);
 }
 
+.cesta-contenidor {
+    position: relative;
+}
+
+#cesta-boto {
+    color: var(--marro-fosc);
+    background: rgba(255, 252, 235, 0.45);
+    border: 1px solid var(--vora-vidre);
+    border-radius: var(--radi-pill);
+    padding: 8px 14px;
+    font-family: 'Jaro', sans-serif;
+    font-size: 1.65em;
+    cursor: pointer;
+}
+
+#cesta-boto:hover,
+#cesta-boto[aria-expanded="true"] {
+    background: rgba(255, 252, 235, 0.82);
+    box-shadow: 0 6px 14px rgba(58, 35, 10, 0.08);
+}
+
+#cesta {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    z-index: 60;
+    width: min(420px, calc(100vw - 28px));
+    padding: 16px;
+    background: rgba(255, 252, 235, 0.96);
+    border: 1px solid var(--vora-vidre);
+    border-radius: 20px;
+    box-shadow: 0 18px 36px rgba(58, 35, 10, 0.22);
+    backdrop-filter: blur(16px);
+}
+
+#cesta[hidden] {
+    display: none;
+}
+
+#cesta table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#cesta th,
+#cesta td {
+    padding: 8px 6px;
+    text-align: left;
+    border-bottom: 1px solid rgba(58, 35, 10, 0.16);
+}
+
 .home {
     background: linear-gradient(135deg, rgba(185, 110, 41, 0.24), rgba(185, 110, 41, 0.12));
     box-shadow: inset 0 0 0 1px rgba(185, 110, 41, 0.35);
@@ -754,6 +805,8 @@ footer > p { font-size: 12px; opacity: 0.85; }
 @media (max-width: 700px) {
     header > nav { border-radius: 26px; padding: 12px 14px; justify-content: center; position: static; }
     .btn-nav { font-size: 1.45em; padding: 5px 11px; }
+    #cesta-boto { font-size: 1.45em; padding: 6px 11px; }
+    #cesta { right: 0; }
     #jocs { padding: 24px 18px; }
     .card-marro, .pagina-interior .card.principal, .privacitat > section { padding: 26px 20px; }
     .pagina-interior { padding: 0 14px; }
